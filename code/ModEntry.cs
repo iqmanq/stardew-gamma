@@ -271,6 +271,9 @@ public class ModEntry : Mod
         api.AddBoolOption(ModManifest, () => Config.AutoDeleteOldChats, v => Config.AutoDeleteOldChats = v,
             () => "Auto-delete oldest empty chats", () => "When the chat cap is reached, empty chats are removed oldest-first. Off: unlimited chats");
 
+        api.AddSectionTitle(ModManifest, () => "Attribution");
+        api.AddParagraph(ModManifest, () => "Game facts are looked up live on the Stardew Valley Wiki (CC BY-NC-SA 3.0). Wiki-based answers are shared under the same license.");
+
         Monitor.Log("Registered config options with Generic Mod Config Menu.", LogLevel.Info);
     }
 

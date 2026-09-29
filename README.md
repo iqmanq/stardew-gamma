@@ -208,6 +208,16 @@ whatever tools the AI chooses to call — inventory, chests, quests, mod list…
 provider you configured. Nothing is sent until you ask something. Use a local model via
 Ollama/LM Studio if you want everything to stay on your machine.
 
+## Attribution & License
+
+Game facts this mod looks up at runtime come from the
+[Stardew Valley Wiki](https://stardewvalleywiki.com/) by its contributors,
+used under
+[CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+Pages are fetched live via the wiki API and may be truncated or summarized
+when answering. Wiki-derived answers are shared under the same license.
+This mod is distributed non-commercially and accepts no donations.
+
 ## Building
 
 Requires the .NET SDK (any recent version) and Stardew Valley 1.6 + SMAPI installed.

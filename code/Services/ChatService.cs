@@ -236,6 +236,7 @@ public class ChatService
         sb.AppendLine("- Keep answers reasonably short and conversational.");
         sb.AppendLine("- You are read-only: you can see the game but cannot change it. If asked to do something in-game, say so and suggest how they can do it.");
         sb.AppendLine("- The player may have mods that change or add content; check the installed mods list and prefer wiki answers for vanilla questions.");
+        sb.AppendLine("- When your answer is based on the Stardew Valley Wiki, name the wiki page you used (e.g. \"Source: Stardew Valley Wiki — Silo\").");
         if (!string.IsNullOrWhiteSpace(extra)) sb.AppendLine().AppendLine(extra);
         return sb.ToString();
     }
